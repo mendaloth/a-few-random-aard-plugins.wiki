@@ -16,6 +16,7 @@ Just a simple utility function Used by the Plugin's Author
 *exporter portals        - Put portals in the portal bag.
 
 
+
 # Download and installation.
 1. Download the file from here by right clicking the link and select "Save Link as"  - https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/master/Aardwolf_Equipment_Exporter.xml.
 2. Save the file to your Muschlient Install folder. I recommend creating a sub-folder inside the plugins folder called something like "My Plugins." This makes it easier to move to a new install of Mushclient, by just moving that folder.
