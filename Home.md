@@ -7,7 +7,6 @@ If you discover a bug or an issue with a plugin, no matter how small, [please su
 | ------------- |:-------------:| 
 | [[Equipment Exporter]] | Automatically exports the stats and data from all of your equipment into CSV files.  | 
 | [[Progress Reporter]] | Compares how many levels and how much experience you have gained compared to an "end game" !T9R7L201 character.  | 
-| [[Equipment Exporter Overview]] | Automatically exports the stats and data from all of your equipment into CSV files.  | 
 | [[Repop Reporter]] | A simple plugin to report when an area repops. | 
 | [[Fake Tracker Channel]] | This plugin creates a fake "tracker" channel to limit the spam on your other channels.  | 
 | [[Remote Social Capture]] | This plugin captures any remote socials and sends them to Fiendish's Chat Window.  | 
