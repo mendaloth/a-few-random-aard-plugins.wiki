@@ -19,6 +19,7 @@ exporter clear          - Will clear any equipment data currently imported. Noth
 exporter export         - Exports the information to a file when done capturing.
 
 _Just a simple utility function Used by the Plugin's Author_
+
 exporter portals        - Put portals in the portal bag.
 
 
