@@ -1,1 +1,3 @@
 Welcome to the a-few-random-aard-plugins wiki!
+
+If you discover a bug or an issue with a plugin, no matter how small, [please submit it as an issue](https://github.com/mendaloth/a-few-random-aard-plugins/issues/new?body=Which+specific+plugin+are+you+using%2C+i.e.+equipment+exporter%2C+or+progress%0D%0Areporter%3F%0D%0A%0D%0AWhat+steps+will+reproduce+the+problem%3F%0D%0A1.%0D%0A2.%0D%0A3.%0D%0A%0D%0AWhat+is+the+expected+output%3F+What+do+you+see+instead%3F%0D%0A%0D%0A%0D%0AWhat+version+of+the+product+are+you+using%3F+On+what+operating+system%3F%0D%0A%0D%0A%0D%0APlease+provide+any+additional+information+below.). 
