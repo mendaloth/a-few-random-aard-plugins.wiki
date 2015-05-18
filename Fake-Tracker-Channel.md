@@ -35,9 +35,8 @@ This plugin creates a fake "tracker" channel to limit the spam on your other cha
 1. Download the file from here by right clicking the link and select "Save Link as". To Determine which version to download type "checkversion" in Mushclient
      
       If it's above r1810 download this: https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/master/Aardwolf_Fake_Tracker_Channel.xml. 
-https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/master/Aardwolf_Equipment_Exporter.xml.
 
-     For the older version download this: https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/master/Aardwolf_Fake_Tracker_Channel.xml. 
+     For the older version download this: https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/ee70a173b6eb49fa27218fb55e45ae3db5ee17b4/Aardwolf_Fake_Tracker_Channel.xml. 
 
      Complaints about this process?  Talk to Fiendish, I think StopEvaluatingTriggers(true) is anti-social and borderline malpractice!
 2. Save the file to your Muschlient Install folder. I recommend creating a sub-folder inside the plugins folder called something like "My Plugins." This makes it easier to move to a new install of Mushclient, by just moving that folder.
