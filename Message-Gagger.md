@@ -17,7 +17,7 @@ gagger <deity>                --> Sets the deity as listed in
 
 A good deal of spellup messages are pre-loaded in the txt file downloaded using the directions below. To add a message just copy and paste the entire message, one per line, onto a new line. If you use
 
-'<deity>'
+`<deity>`
 
 it will automatically replace
 
