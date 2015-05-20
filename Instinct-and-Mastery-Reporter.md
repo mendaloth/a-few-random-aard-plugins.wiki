@@ -2,7 +2,7 @@
 
  Aardwolf Instinct/Mastery Reporter v 1.0
 
- <================================ ACTIONS =================================>
+ACTIONS
 
 help report                --> Displays this help file and the mudside help
                               >  file for the report command.
