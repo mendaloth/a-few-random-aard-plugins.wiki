@@ -1,8 +1,6 @@
 #Help File
 
- Aardwolf Instinct/Mastery Reporter v 1.0
-
-ACTIONS
+Aardwolf Instinct/Mastery Reporter v 1.0
 
 help report                --> Displays this help file and the mudside help
                               >  file for the report command.
