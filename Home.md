@@ -16,4 +16,6 @@ If you discover a bug or an issue with a plugin, no matter how small, [please su
 | [[Auto Clan Donater]] | Automatically exports the stats and data from all of your equipment into CSV files.  | 
 | [[Channel Snoozer]] | This plugin will turn snooze a channel, turning it off then automatically turning it back on after the set amount of time has passed.  | 
 | [[Instinct and Mastery Reporter]] | This plugin will report your instinct and mastery to the room or a channel.  | 
-| [[Train Goal Tracker]] | This plugin provide information on trains needed to reach hp/mana/moves or stat goals.  | 
+| [[Train Goal Tracker]] | This plugin provides information on trains needed to reach hp/mana/moves or stat 
+goals.  | 
+| [[Instinct Goal Tracker]] | This plugin provides information on train/gold costs needed to reach instinct goals.  | 
