@@ -1,17 +1,25 @@
 Aardwolf Instinct Goal Tracker Tracker v 1.0
 
+
 <=================== ACTIONS ===================>
-instinct help                   --> Displays this message.                                 
+
+instinct help                   --> Displays this message.  
+
+                               
 instinct refresh                --> Refreshes how many of each instinct you have bought
                                   > by checking 'instinct all'.
+
 instinct goal <instinct>        --> Displays the current goal for <instinct>.
+
 instinct endgoal                --> Shows your progress towards your end goal for every
                                   > instinct.
+
 instinct nextgoal               --> Shows your progress towards the next unreached goal for
                                   > every instinct.
 
 <=================== Settings ==================>							  						  
 instinct addgoal <instinct> <goal>
+
 instinct delgoal <instinct> <goal>
 
 #Download and installation.
