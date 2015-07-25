@@ -9,7 +9,7 @@ instinct help                   --> Displays this message.
 instinct refresh                --> Refreshes how many of each instinct you have bought
                                   > by checking 'instinct all'.
 
-instinct goal <instinct>        --> Displays the current goal for <instinct>.
+instinct goal \<instinct\>        --> Displays the current goal for <instinct>.
 
 instinct endgoal                --> Shows your progress towards your end goal for every
                                   > instinct.
@@ -18,7 +18,7 @@ instinct nextgoal               --> Shows your progress towards the next unreach
                                   > every instinct.
 
 <=================== Settings ==================>							  						  
-instinct addgoal <instinct> <goal>
+instinct addgoal \<instinct\> \<goal\>
 
 instinct delgoal <instinct> <goal>
 
