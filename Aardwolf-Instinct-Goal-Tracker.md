@@ -20,7 +20,7 @@ instinct nextgoal               --> Shows your progress towards the next unreach
 <=================== Settings ==================>							  						  
 instinct addgoal \<instinct\> \<goal\>
 
-instinct delgoal <instinct> <goal>
+instinct delgoal \<instinct\> \<goal\>
 
 #Download and installation.
 1. Download the file from here by right clicking the link and select "Save Link as"  - https://raw.githubusercontent.com/mendaloth/a-few-random-aard-plugins/master/Aardwolf_Instinct_Goal_Tracker.xml. 
