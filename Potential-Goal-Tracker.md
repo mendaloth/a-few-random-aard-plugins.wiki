@@ -10,6 +10,7 @@ potgoal delgoal <goal>   --> Deletes a goal.
 
 
 <=================== REPORTS ===================>
+
 potgoal nextgoal         --> Shows how many QPs until your next potential goal.
 
 potgoal endgoal          --> Shows how many QPs until your last potential goal.
