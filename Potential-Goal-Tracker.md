@@ -23,7 +23,7 @@ potgoal mcosts <qty>     --> Shows how many QPs to buy <qty> in potential.
 
 potgoal cost <frm> <to>  --> Shows how many QPs it takes to go <frm> <to> potential.
 
-                           > Mostly to help your friends...
+                         --> Mostly to help your friends...
 
 #Download and installation.
 1. Download the file from here by right clicking the link and select "Save Link as"  - 
