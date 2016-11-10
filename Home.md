@@ -18,3 +18,4 @@ If you discover a bug or an issue with a plugin, no matter how small, [please su
 | [[Instinct and Mastery Reporter]] | This plugin will report your instinct and mastery to the room or a channel.  | 
 | [[Train Goal Tracker]] | This plugin provides information on trains needed to reach hp/mana/moves or stat goals.  | 
 | [[Instinct Goal Tracker]] | This plugin provides information on train/gold costs needed to reach instinct goals.  | 
+| [[Potential Goal Tracker]] | This tracks your QP costs and progress towards potential goals you have set.  | 
