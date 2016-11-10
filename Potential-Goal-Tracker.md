@@ -1,29 +1,29 @@
 Aardwolf Potential Goal Tracker v1.0
 
-<=================== ACTIONS ===================>
+     <=================== ACTIONS ===================>
 
-potgoal help             --> Displays this message.  
+     potgoal help             --> Displays this message.  
                                
-potgoal addgoal <goal>   --> Adds a goal for potential.
+     potgoal addgoal <goal>   --> Adds a goal for potential.
 
-potgoal delgoal <goal>   --> Deletes a goal.
+     potgoal delgoal <goal>   --> Deletes a goal.
 
 
-`<=================== REPORTS ===================>
+     <=================== REPORTS ===================>
 
-potgoal nextgoal         --> Shows how many QPs until your next potential goal.
+     potgoal nextgoal         --> Shows how many QPs until your next potential goal.
 
-potgoal endgoal          --> Shows how many QPs until your last potential goal.
+     potgoal endgoal          --> Shows how many QPs until your last potential goal.
 
-potgoal allgoals         --> Shows how many QPs for all of your last potential goals.
+     potgoal allgoals         --> Shows how many QPs for all of your last potential goals.
 
 
 	   
-potgoal mcosts <qty>     --> Shows how many QPs to buy <qty> in potential.
+     potgoal mcosts <qty>     --> Shows how many QPs to buy <qty> in potential.
 
-potgoal cost <frm> <to>  --> Shows how many QPs it takes to go <frm> <to> potential.
+     potgoal cost <frm> <to>  --> Shows how many QPs it takes to go <frm> <to> potential.
 
-                         --> Mostly to help your friends...`
+                              --> Mostly to help your friends...
 
 #Download and installation.
 1. Download the file from here by right clicking the link and select "Save Link as"  - 
