@@ -19,3 +19,4 @@ If you discover a bug or an issue with a plugin, no matter how small, [please su
 | [[Train Goal Tracker]] | This plugin provides information on trains needed to reach hp/mana/moves or stat goals.  | 
 | [[Instinct Goal Tracker]] | This plugin provides information on train/gold costs needed to reach instinct goals.  | 
 | [[Potential Goal Tracker]] | This plugin tracks your QP costs and progress towards potential goals you have set.  | 
+| [[/Notes in Player's Finger]] | This plugin lets you add notes about a player that show up when you finger them.  | 
