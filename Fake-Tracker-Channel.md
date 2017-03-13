@@ -3,7 +3,7 @@
 This plugin creates a fake "tracker" channel to limit the spam on your other channels. 
 
 #Help File
- Aardwolf Fake Tracker Channel v 1.0
+ Aardwolf Fake Tracker Channel v 1.2
  
 <=================== ACTIONS ===================>
 
@@ -19,10 +19,11 @@ This plugin creates a fake "tracker" channel to limit the spam on your other cha
 <==================== SETUP ====================>
 
  1) Create a mudside alias using this command:
-       "alias tracker echo {chan ch=tracker}@r[@RTracker@r]@w:"
+       "alias tracker echo @r[@RTracker@r]@w:"
 
-   Note: You can change the color codes to whatever you like, but the {chan ch=tracker} 
-      is required and must be a different color than the part after.
+  Note: You can change the color codes to whatever you like, but the [Tracker]: 
+     is required.  If you had a previous version of this plugin note that the
+     alias has changed and will need to be updated.
  
 <========== WHY IS IT SETUP LIKE THIS?==========>
 
